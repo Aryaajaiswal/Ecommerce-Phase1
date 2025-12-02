@@ -1,0 +1,422 @@
+[
+  {
+    "title": "Aurora Wireless Headphones",
+    "slug": "aurora-wireless-headphones",
+    "description": "Comfortable over-ear wireless headphones with active noise cancellation.",
+    "category": "Electronics",
+    "price": 3499,
+    "currency": "INR",
+    "images": [
+      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&h=400&fit=crop"
+    ],
+    "inStock": true,
+    "rating": 4.5,
+    "numReviews": 124
+  },
+  {
+    "title": "Luna Ceramic Coffee Mug (350ml)",
+    "slug": "luna-ceramic-coffee-mug",
+    "description": "Hand-glazed ceramic coffee mug with ergonomic handle.",
+    "category": "Home & Kitchen",
+    "price": 499,
+    "currency": "INR",
+    "images": [
+      "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=600&h=400&fit=crop"
+    ],
+    "inStock": true,
+    "rating": 4.2,
+    "numReviews": 45
+  },
+  {
+    "title": "Atlas Running Shoes - Men",
+    "slug": "atlas-running-shoes-men",
+    "description": "Lightweight running shoes with breathable mesh upper.",
+    "category": "Footwear",
+    "price": 2599,
+    "currency": "INR",
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=400&fit=crop"
+    ],
+    "inStock": true,
+    "rating": 4.7,
+    "numReviews": 310
+  },
+  {
+    "title": "Premium Notebook Set",
+    "slug": "premium-notebook-set",
+    "description": "High-quality leather-bound notebook set for professionals.",
+    "category": "Stationery",
+    "price": 349,
+    "currency": "INR",
+    "images": [
+      "https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=600&h=400&fit=crop"
+    ],
+    "inStock": true,
+    "rating": 4.4,
+    "numReviews": 21
+  },
+  {
+    "title": "Camping Backpack 50L",
+    "slug": "camping-backpack-50l",
+    "description": "Durable waterproof backpack perfect for outdoor adventures.",
+    "category": "Outdoors",
+    "price": 399,
+    "currency": "INR",
+    "images": [
+      "https://images.unsplash.com/photo-1622260614153-03223fb72052?w=600&h=400&fit=crop"
+    ],
+    "inStock": true,
+    "rating": 4.7,
+    "numReviews": 28
+  },
+  {
+    "title": "Organic Face Cream",
+    "slug": "organic-face-cream",
+    "description": "Natural moisturizing face cream with SPF protection.",
+    "category": "Health & Personal Care",
+    "price": 449,
+    "currency": "INR",
+    "images": [
+      "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=600&h=400&fit=crop"
+    ],
+    "inStock": true,
+    "rating": 3.5,
+    "numReviews": 35
+  },
+  {
+    "title": "Smart Watch Pro",
+    "slug": "smart-watch-pro",
+    "description": "Feature-rich smartwatch with health tracking and notifications.",
+    "category": "Electronics",
+    "price": 499,
+    "currency": "INR",
+    "images": [
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&h=400&fit=crop"
+    ],
+    "inStock": true,
+    "rating": 3.8,
+    "numReviews": 42
+  },
+  {
+    "title": "Stainless Steel Cookware Set",
+    "slug": "stainless-steel-cookware-set",
+    "description": "Professional-grade cookware set with non-stick coating.",
+    "category": "Home & Kitchen",
+    "price": 549,
+    "currency": "INR",
+    "images": [
+      "https://images.unsplash.com/photo-1584990347449-39b4aa02d4c7?w=600&h=400&fit=crop"
+    ],
+    "inStock": true,
+    "rating": 4.1,
+    "numReviews": 49
+  },
+  {
+    "title": "Casual Sneakers - Unisex",
+    "slug": "casual-sneakers-unisex",
+    "description": "Comfortable everyday sneakers with classic design.",
+    "category": "Footwear",
+    "price": 599,
+    "currency": "INR",
+    "images": [
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=600&h=400&fit=crop"
+    ],
+    "inStock": true,
+    "rating": 4.4,
+    "numReviews": 56
+  },
+  {
+    "title": "Fountain Pen Collection",
+    "slug": "fountain-pen-collection",
+    "description": "Elegant fountain pens with smooth ink flow.",
+    "category": "Stationery",
+    "price": 649,
+    "currency": "INR",
+    "images": [
+      "https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?w=600&h=400&fit=crop"
+    ],
+    "inStock": true,
+    "rating": 4.7,
+    "numReviews": 63
+  },
+  {
+    "title": "Hiking Boots - Waterproof",
+    "slug": "hiking-boots-waterproof",
+    "description": "Rugged waterproof hiking boots with ankle support.",
+    "category": "Outdoors",
+    "price": 699,
+    "currency": "INR",
+    "images": [
+      "https://images.unsplash.com/photo-1520639888713-7851133b1ed0?w=600&h=400&fit=crop"
+    ],
+    "inStock": true,
+    "rating": 3.5,
+    "numReviews": 70
+  },
+  {
+    "title": "Vitamin C Serum",
+    "slug": "vitamin-c-serum",
+    "description": "Brightening serum with natural vitamin C extracts.",
+    "category": "Health & Personal Care",
+    "price": 749,
+    "currency": "INR",
+    "images": [
+      "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=600&h=400&fit=crop"
+    ],
+    "inStock": true,
+    "rating": 3.8,
+    "numReviews": 77
+  },
+  {
+    "title": "Wireless Bluetooth Speaker",
+    "slug": "wireless-bluetooth-speaker",
+    "description": "Portable speaker with 360-degree sound and deep bass.",
+    "category": "Electronics",
+    "price": 799,
+    "currency": "INR",
+    "images": [
+      "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=600&h=400&fit=crop"
+    ],
+    "inStock": true,
+    "rating": 4.1,
+    "numReviews": 84
+  },
+  {
+    "title": "Glass Food Storage Containers",
+    "slug": "glass-food-storage-containers",
+    "description": "Eco-friendly glass containers with airtight lids.",
+    "category": "Home & Kitchen",
+    "price": 849,
+    "currency": "INR",
+    "images": [
+      "https://images.unsplash.com/photo-1584308972272-9e4e7685e80f?w=600&h=400&fit=crop"
+    ],
+    "inStock": true,
+    "rating": 4.4,
+    "numReviews": 91
+  },
+  {
+    "title": "Leather Formal Shoes",
+    "slug": "leather-formal-shoes",
+    "description": "Premium leather dress shoes for formal occasions.",
+    "category": "Footwear",
+    "price": 899,
+    "currency": "INR",
+    "images": [
+      "https://images.unsplash.com/photo-1614252235316-8c857d38b5f4?w=600&h=400&fit=crop"
+    ],
+    "inStock": true,
+    "rating": 4.7,
+    "numReviews": 98
+  },
+  {
+    "title": "Desk Organizer Set",
+    "slug": "desk-organizer-set",
+    "description": "Bamboo desk organizer with multiple compartments.",
+    "category": "Stationery",
+    "price": 949,
+    "currency": "INR",
+    "images": [
+      "https://images.unsplash.com/photo-1611269154421-4e27233ac5c7?w=600&h=400&fit=crop"
+    ],
+    "inStock": true,
+    "rating": 3.5,
+    "numReviews": 105
+  },
+  {
+    "title": "Camping Tent 4-Person",
+    "slug": "camping-tent-4-person",
+    "description": "Spacious waterproof tent with easy setup.",
+    "category": "Outdoors",
+    "price": 999,
+    "currency": "INR",
+    "images": [
+      "https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?w=600&h=400&fit=crop"
+    ],
+    "inStock": true,
+    "rating": 3.8,
+    "numReviews": 112
+  },
+  {
+    "title": "Electric Toothbrush",
+    "slug": "electric-toothbrush",
+    "description": "Rechargeable electric toothbrush with multiple modes.",
+    "category": "Health & Personal Care",
+    "price": 1049,
+    "currency": "INR",
+    "images": [
+      "https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?w=600&h=400&fit=crop"
+    ],
+    "inStock": true,
+    "rating": 4.1,
+    "numReviews": 119
+  },
+  {
+    "title": "Laptop Stand Aluminum",
+    "slug": "laptop-stand-aluminum",
+    "description": "Ergonomic laptop stand with adjustable height.",
+    "category": "Electronics",
+    "price": 1099,
+    "currency": "INR",
+    "images": [
+      "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=600&h=400&fit=crop"
+    ],
+    "inStock": true,
+    "rating": 4.4,
+    "numReviews": 126
+  },
+  {
+    "title": "Ceramic Dinner Set",
+    "slug": "ceramic-dinner-set",
+    "description": "Beautiful 24-piece ceramic dinner set for 6 people.",
+    "category": "Home & Kitchen",
+    "price": 1149,
+    "currency": "INR",
+    "images": [
+      "https://images.unsplash.com/photo-1578500494198-246f612d3b3d?w=600&h=400&fit=crop"
+    ],
+    "inStock": true,
+    "rating": 4.7,
+    "numReviews": 133
+  },
+  {
+    "title": "Sports Training Shoes",
+    "slug": "sports-training-shoes",
+    "description": "High-performance training shoes for gym and sports.",
+    "category": "Footwear",
+    "price": 1199,
+    "currency": "INR",
+    "images": [
+      "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=600&h=400&fit=crop"
+    ],
+    "inStock": true,
+    "rating": 3.5,
+    "numReviews": 140
+  },
+  {
+    "title": "Art Supplies Kit",
+    "slug": "art-supplies-kit",
+    "description": "Complete art supplies kit with brushes, paints, and canvas.",
+    "category": "Stationery",
+    "price": 1249,
+    "currency": "INR",
+    "images": [
+      "https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=600&h=400&fit=crop"
+    ],
+    "inStock": true,
+    "rating": 3.8,
+    "numReviews": 147
+  },
+  {
+    "title": "Portable Camping Stove",
+    "slug": "portable-camping-stove",
+    "description": "Compact gas stove perfect for outdoor cooking.",
+    "category": "Outdoors",
+    "price": 1299,
+    "currency": "INR",
+    "images": [
+      "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=600&h=400&fit=crop"
+    ],
+    "inStock": true,
+    "rating": 4.1,
+    "numReviews": 154
+  },
+  {
+    "title": "Yoga Mat Premium",
+    "slug": "yoga-mat-premium",
+    "description": "Non-slip yoga mat with extra cushioning.",
+    "category": "Health & Personal Care",
+    "price": 1349,
+    "currency": "INR",
+    "images": [
+      "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=600&h=400&fit=crop"
+    ],
+    "inStock": true,
+    "rating": 4.4,
+    "numReviews": 161
+  },
+  {
+    "title": "Wireless Earbuds Pro",
+    "slug": "wireless-earbuds-pro",
+    "description": "True wireless earbuds with active noise cancellation.",
+    "category": "Electronics",
+    "price": 1399,
+    "currency": "INR",
+    "images": [
+      "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=600&h=400&fit=crop"
+    ],
+    "inStock": true,
+    "rating": 4.7,
+    "numReviews": 168
+  },
+  {
+    "title": "Coffee Maker French Press",
+    "slug": "coffee-maker-french-press",
+    "description": "Premium French press coffee maker with thermal carafe.",
+    "category": "Home & Kitchen",
+    "price": 1449,
+    "currency": "INR",
+    "images": [
+      "https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?w=600&h=400&fit=crop"
+    ],
+    "inStock": true,
+    "rating": 3.5,
+    "numReviews": 175
+  },
+  {
+    "title": "Chelsea Boots Leather",
+    "slug": "chelsea-boots-leather",
+    "description": "Classic leather Chelsea boots with elastic sides.",
+    "category": "Footwear",
+    "price": 1499,
+    "currency": "INR",
+    "images": [
+      "https://images.unsplash.com/photo-1608256246200-53e635b5b65f?w=600&h=400&fit=crop"
+    ],
+    "inStock": true,
+    "rating": 3.8,
+    "numReviews": 182
+  },
+  {
+    "title": "Planner & Journal Set",
+    "slug": "planner-journal-set",
+    "description": "Daily planner and journal with motivational quotes.",
+    "category": "Stationery",
+    "price": 1549,
+    "currency": "INR",
+    "images": [
+      "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=600&h=400&fit=crop"
+    ],
+    "inStock": true,
+    "rating": 4.1,
+    "numReviews": 189
+  },
+  {
+    "title": "Sleeping Bag Winter",
+    "slug": "sleeping-bag-winter",
+    "description": "Insulated sleeping bag rated for cold weather camping.",
+    "category": "Outdoors",
+    "price": 1599,
+    "currency": "INR",
+    "images": [
+      "https://images.unsplash.com/photo-1520095972714-909e91b038e5?w=600&h=400&fit=crop"
+    ],
+    "inStock": true,
+    "rating": 4.4,
+    "numReviews": 196
+  },
+  {
+    "title": "Fitness Tracker Band",
+    "slug": "fitness-tracker-band",
+    "description": "Advanced fitness tracker with heart rate monitor.",
+    "category": "Health & Personal Care",
+    "price": 1649,
+    "currency": "INR",
+    "images": [
+      "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=600&h=400&fit=crop"
+    ],
+    "inStock": true,
+    "rating": 4.7,
+    "numReviews": 203
+  }
+]
